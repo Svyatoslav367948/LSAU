@@ -1,0 +1,8 @@
+# Временные файлы
+~$*
+~WRL*.tmp
+*.tmp
+
+# Файлы ОС
+.DS_Store
+Thumbs.db
